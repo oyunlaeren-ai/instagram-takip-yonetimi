@@ -1,2 +1,3 @@
-# instagram-takip-yonetimi
-instagram-takip-yonetimi
+# Instagram Takip Yönetimi
+
+Instagram takip yönetimi için başlangıç deposu.
