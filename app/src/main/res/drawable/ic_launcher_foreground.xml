@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Center group inside 66dp safe zone (21..87 in 108dp canvas) -->
+    <group
+        android:translateX="24"
+        android:translateY="24">
+        <!-- User Analytics & Camera/Ring Badge -->
+        <!-- User 1 (Main) -->
+        <path
+            android:fillColor="#FFFFFFFF"
+            android:pathData="M30,16 C34.42,16 38,12.42 38,8 C38,3.58 34.42,0 30,0 C25.58,0 22,3.58 22,8 C22,12.42 25.58,16 30,16 Z" />
+        <path
+            android:fillColor="#FFFFFFFF"
+            android:pathData="M30,20 C20.67,20 12,24.69 12,30 L12,34 L48,34 L48,30 C48,24.69 39.33,20 30,20 Z" />
+        <!-- Graph / Arrow Badge -->
+        <path
+            android:fillColor="#FFFFFFFF"
+            android:pathData="M4,44 L16,36 L26,42 L44,28 L44,36 L48,36 L48,22 L34,22 L34,26 L42,26 L26,38 L16,32 L2,42 Z" />
+        <!-- Connected nodes indicator -->
+        <path
+            android:fillColor="#FFE0E7FF"
+            android:pathData="M8,54 C9.66,54 11,52.66 11,51 C11,49.34 9.66,48 8,48 C6.34,48 5,49.34 5,51 C5,52.66 6.34,54 8,54 Z" />
+        <path
+            android:fillColor="#FFE0E7FF"
+            android:pathData="M24,54 C25.66,54 27,52.66 27,51 C27,49.34 25.66,48 24,48 C22.34,48 21,49.34 21,51 C21,52.66 22.34,54 24,54 Z" />
+        <path
+            android:fillColor="#FFE0E7FF"
+            android:pathData="M40,54 C41.66,54 43,52.66 43,51 C43,49.34 41.66,48 40,48 C38.34,48 37,49.34 37,51 C37,52.66 38.34,54 40,54 Z" />
+        <path
+            android:fillColor="#FFE0E7FF"
+            android:pathData="M56,54 C57.66,54 59,52.66 59,51 C59,49.34 57.66,48 56,48 C54.34,48 53,49.34 53,51 C53,52.66 54.34,54 56,54 Z" />
+    </group>
+</vector>
